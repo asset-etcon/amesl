@@ -66,7 +66,7 @@ export async function Footer() {
           <h3>Make reliability<br />part of your practice.</h3>
           <a href={trainingUrl} target="_blank" rel="noopener noreferrer">Visit training portal <ArrowUpRight size={14} /></a>
           <div className="footer-vcgl-mark">
-            <Image className="footer-vcgl-logo" src="/vcgl%20wheel%20logo.png" alt="VCGL wheel logo" width={160} height={160} />
+            <Image className="footer-vcgl-logo" src="/New%20Vcgl%20Subsidiaries%20wheel.png" alt="VCGL subsidiaries wheel logo" width={160} height={160} />
             <p>Asset Matrix Energy Ltd., a subsidiary of VCGL</p>
           </div>
         </div>
